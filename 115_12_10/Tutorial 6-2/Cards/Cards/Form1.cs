@@ -21,7 +21,7 @@ namespace Cards
         {
             if (cardListBox.SelectedIndex != -1)
             {
-                showCard(cardListBox.SelectedItem.ToString());
+                ShowCard(cardListBox.SelectedItem.ToString());
             }
             else
             {
@@ -29,7 +29,7 @@ namespace Cards
             }
         }
 
-        private void showCard(string cardName)
+        private void ShowCard(string cardName)
         {
             switch (cardName)
             {
@@ -69,6 +69,13 @@ namespace Cards
             aceSpadesPictureBox.Visible = false;
             tenHeartsPictureBox.Visible = false;
             kingClubsPictureBox.Visible = true;
+        }
+        
+
+        private void exitButton_Click(object sender, EventArgs e)
+        {
+            // Close the form.
+            this.Close();
         }
     }
 }
